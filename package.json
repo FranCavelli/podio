@@ -1,0 +1,32 @@
+{
+  "name": "podio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot de Discord que arma un podio con el elo real de LoL de las cuentas que le cargues",
+  "type": "module",
+  "main": "src/index.js",
+  "author": "FranCavelli",
+  "license": "MIT",
+  "keywords": [
+    "discord-bot",
+    "discordjs",
+    "league-of-legends",
+    "riot-api",
+    "leaderboard"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FranCavelli/podio.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "test-render": "node --env-file=.env src/test-render.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "discord.js": "^14.16.3"
+  }
+}
